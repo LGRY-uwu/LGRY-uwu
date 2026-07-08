@@ -29,6 +29,6 @@ I'm not that good, but I hope this helps!
 ### GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=LGRY-uwu&show_icons=true&theme=radical" alt="LGRY-uwu's GitHub stats" height="150px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LGRY-uwu&layout=compact&theme=radical" alt="LGRY-uwu's Top Langs" height="150px" />
+  <img src="https://img.shields.io/github/stars/LGRY-uwu?style=flat-square&label=Total%20Stars&color=eed535&logo=github" alt="Total Stars" />
+  <img src="https://img.shields.io/github/followers/LGRY-uwu?style=flat-square&label=Followers&color=007acc&logo=github" alt="Followers" />
 </p>
